@@ -1,0 +1,31 @@
+.box {
+    background-color:teal;
+    padding: 0px 0px 20px 0px;
+}
+
+.box h1 {
+background-color:rgb(239, 239, 191); 
+}
+.margin {
+margin: 20px;
+}
+.margin2 {
+margin: 40px;
+}
+.contenedor {
+background-color:paleturquoise;
+height: 100vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+.grid {
+    height: 100vh;
+    background-color: rgb(55, 94, 94);
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 2fr;
+}
+.item:nth-child(even) {
+    background-color: salmon;
+}
